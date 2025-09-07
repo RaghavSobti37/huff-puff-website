@@ -1,0 +1,24 @@
+<svg width="100" height="100" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+  <g stroke="#222831" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- Outer Circle -->
+    <circle cx="12" cy="12" r="9" />
+    <!-- Inner Pointer -->
+    <path d="M12 15 L9 9 L16 11 L12 15 Z" />
+  </g>
+  <!-- Outer Circle -->
+  <circle 
+    cx="12" cy="12" r="9" 
+    stroke="var(--deep-charcoal)" 
+    stroke-width="1.5" 
+    stroke-linecap="round" 
+    stroke-linejoin="round" 
+    fill="none" />
+  <!-- Inner Pointer -->
+  <path 
+    d="M12 15 L9 9 L16 11 L12 15 Z" 
+    stroke="var(--deep-charcoal)" 
+    stroke-width="1.5" 
+    stroke-linecap="round" 
+    stroke-linejoin="round" 
+    fill="var(--primary-yellow)" />
+</svg>

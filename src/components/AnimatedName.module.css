@@ -1,0 +1,31 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  text-transform: uppercase;
+  overflow: hidden;
+  position: relative;
+  height: 80px; /* Adjust as needed */
+}
+
+.huffPuffContainer, .autopilotContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+}
+
+.huffPuff {
+  font-size: 2.5rem;
+  color: var(--deep-charcoal);
+  letter-spacing: 0.1em;
+}
+
+.autopilot {
+  font-size: 2.5rem;
+  color: var(--tech-blue);
+  letter-spacing: 0.1em;
+}
